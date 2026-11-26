@@ -10,7 +10,7 @@
   <!-- Dynamic Typing Terminal Animation -->
   <p align="center">
     <a href="https://portfolio-3hns.onrender.com/">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=👋+Hello+World%2C+I'm+Aditya!;🚀+Software+Engineer+%40+Turing;🤖+AI+%26+LLM+Trainer+%40+Snorkel+AI;⚡+FastAPI+%7C+Python+%7C+React.js+%7C+Docker;🧩+350%2B+LeetCode+Problems+Solved+%7C+DSA+Enthusiast;💡+Building+Scalable+Backends+%26+AI+Systems" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=👋+Hello+World%2C+I'm+Aditya!;🚀+Software+Engineer+%40+Turing;🤖+AI+%26+LLM+Trainer+%40+Snorkel+AI;⚡+FastAPI+%7C+Python+%7C+React.js+%7C+Docker;🧩+350%2B+LeetCode+Problems+Solved+%7C+DSA+Enthusiast;💡+Building+Scalable+Backends+%26+AI+Systems" alt="" />
     </a>
   </p>
 
